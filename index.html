@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant: Todos os Duelistas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">VALORANT COMPLETO</div>
+        <p class="subtitle">Guia Definitivo de Todos os Duelistas</p>
+    </header>
+
+    <main>
+        <section class="section">
+            <h2>A Função do Duelista</h2>
+            <p>Os Duelistas são a linha de frente do time. Sua missão fundamental é o <strong>Entry Frags</strong> (entrar primeiro nos pontos), quebrar a formação defensiva e criar espaço para os aliados plantarem a Spike. Eles possuem kits focados em agressividade, mobilidade e abates.</p>
+        </section>
+
+        <hr>
+
+        <section class="section">
+            <h2>Todos os 8 Duelistas</h2>
+            <p>Clique em qualquer agente para ver o veredito tático sobre ele.</p>
+
+            <div class="grid-duelistas">
+                <div class="card" onclick="verVeredito('Jett', 'A Rainha do Espaço', 'O avanço rápido (Dash) e as fumaças instantâneas fazem dela o agente mais consistente e versátil da história do jogo, ideal para criar espaço e usar a Operator.')">
+                    <h3>Jett</h3>
+                    <span class="tag">Mobilidade / Op</span>
+                </div>
+                <div class="card" onclick="verVeredito('Raze', 'Destruição em Área', 'Usa suas Cargas Explosivas para voar para dentro do bomb e limpa posições com granadas. Fantástica para quebrar utilitários de sentinelas.')">
+                    <h3>Raze</h3>
+                    <span class="tag">Dano / Explosivos</span>
+                </div>
+                <div class="card" onclick="verVeredito('Neon', 'Velocidade Elétrica', 'O ápice da velocidade pura. Seus deslizes e corridas quebram totalmente o rastreamento de mira dos oponentes, dominando o meta atual.')">
+                    <h3>Neon</h3>
+                    <span class="tag">Velocidade Máxima</span>
+                </div>
+                <div class="card" onclick="verVeredito('Reyna', 'Soberana do Solo Queue', 'Focada em cura e invulnerabilidade egoísta. Brilha absurdamente nas filas ranqueadas normais, mas perde valor em campeonatos de equipe coordenada.')">
+                    <h3>Reyna</h3>
+                    <span class="tag">Sobrevivência</span>
+                </div>
+                <div class="card" onclick="verVeredito('Phoenix', 'Versatilidade Constante', 'Um kit completo com cura própria, paredes de fogo e flashes. É o duelista mais independente e estável para quem joga sozinho.')">
+                    <h3>Phoenix</h3>
+                    <span class="tag">Auto-Suficiente</span>
+                </div>
+                <div class="card" onclick="verVeredito('Iso', 'Mestre dos Confrontos 1v1', 'Ganha escudos ao abater inimigos e isola oponentes em uma arena fechada. Perfeito para quem confia puramente na própria mira.')">
+                    <h3>Iso</h3>
+                    <span class="tag">Escudo / Mira</span>
+                </div>
+                <div class="card" onclick="verVeredito('Yoru', 'Enganação Tática', 'Usa clones, teletransportes e portais para confundir os inimigos. Requer extrema inteligência e criatividade para dar certo.')">
+                    <h3>Yoru</h3>
+                    <span class="tag">Mente Brilhante</span>
+                </div>
+                <div class="card" onclick="verVeredito('Waylay', 'Controle de Ritmo', 'Controla as linhas de visão e o ritmo das entradas com mecânicas refinadas e agressão cirúrgica na linha de frente.')">
+                    <h3>Waylay</h3>
+                    <span class="tag">Pressão Tática</span>
+                </div>
+            </div>
+
+            <div id="painel-agente" class="painel hidden">
+                <h3 id="nome-agente">Nome do Agente</h3>
+                <h4 id="titulo-agente">Título</h4>
+                <p id="desc-agente">Detalhes aqui...</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="section analise-box">
+            <h2>Qual é o melhor entre eles e por quê?</h2>
+            <p>O título de melhor duelista varia ligeiramente de acordo com o cenário, mas atualmente a disputa principal se divide assim:</p>
+            
+            <div class="melhores-decisao">
+                <div class="melhor-item">
+                    <h3>🏆 Cenário Geral e Campeonatos: <span class="destaque">Jett</span></h3>
+                    <p>A <strong>Jett</strong> continua sendo a melhor de forma unânime devido ao seu <strong>Dash (Brisa de Impulso)</strong>. Nenhuma mecânica no jogo supera a habilidade de entrar no bomb, puxar a mira de todos os inimigos para ela e sair ilesa em um piscar de olhos. Além disso, ela é a melhor usuária da arma <em>Operator</em>.</p>
+                </div>
+
+                <div class="melhor-item">
+                    <h3>⚡ Meta Mecânico Atual: <span class="destaque">Neon</span></h3>
+                    <p>Pela velocidade extrema do meta recente, a <strong>Neon</strong> assumiu o topo em taxas de vitória. A capacidade de deslizar duas vezes e correr em alta velocidade impede que os defensores consigam cravar a mira nela a tempo.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Valorant Hub - Análise Tática de Agentes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
